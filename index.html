@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Luxury Fragrances</title>
+    <meta name="description" content="Discover AURA premium fragrances. Crafted with the finest ingredients for an unforgettable signature scent.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand-logo">AURA</a>
+            <div class="nav-links">
+                <a href="#fragrances" class="nav-link">Fragrances</a>
+                <a href="#story" class="nav-link">Our Story</a>
+                <a href="#collections" class="nav-link">Collections</a>
+            </div>
+            <div class="nav-icons">
+                <button aria-label="Cart" class="icon-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M16 11V7a4 4 0 0 0-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                    </svg>
+                </button>
+                <button class="mobile-toggle" aria-label="Toggle Menu" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#fragrances" class="nav-link">Fragrances</a>
+            <a href="#story" class="nav-link">Our Story</a>
+            <a href="#collections" class="nav-link">Collections</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-image-container">
+            <img src="file:///C:/Users/vhmvi/.gemini/antigravity/brain/a4538887-8fce-45bc-96ed-2c4a00d473b6/hero_perfume_1776591157213.png" alt="AURA Noir Essence" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle reveal">New Collection</p>
+            <h1 class="hero-title reveal delay-1">Noir Essence</h1>
+            <p class="hero-desc reveal delay-2">A captivating blend of midnight jasmine, warm vanilla, and dark amber. An unforgettable impression.</p>
+            <div class="hero-actions reveal delay-3">
+                <a href="#fragrances" class="btn btn-primary">Shop The Collection</a>
+                <a href="#story" class="btn btn-secondary">Discover The Notes</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Fragrances Section -->
+    <section id="fragrances" class="section featured">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Signature Scents</h2>
+                <p class="section-subtitle">Exclusively crafted for the bold, the elegant, and the unforgettable.</p>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card reveal">
+                    <div class="product-image-wrap">
+                        <img src="file:///C:/Users/vhmvi/.gemini/antigravity/brain/a4538887-8fce-45bc-96ed-2c4a00d473b6/product_one_1776591242261.png" alt="Golden Enigma Perfume" class="product-image">
+                        <div class="product-action-overlay">
+                            <button class="btn btn-primary btn-full">Add To Cart | $185</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Golden Enigma</h3>
+                        <p class="product-notes">Oud • Rose • Sandalwood</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal delay-1">
+                    <div class="product-image-wrap">
+                        <img src="file:///C:/Users/vhmvi/.gemini/antigravity/brain/a4538887-8fce-45bc-96ed-2c4a00d473b6/product_two_1776591388963.png" alt="Amber Radiance Perfume" class="product-image">
+                        <div class="product-action-overlay">
+                            <button class="btn btn-primary btn-full">Add To Cart | $145</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Amber Radiance</h3>
+                        <p class="product-notes">Amber • Bergamot • Patchouli</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal delay-2">
+                    <div class="product-image-wrap">
+                        <img src="file:///C:/Users/vhmvi/.gemini/antigravity/brain/a4538887-8fce-45bc-96ed-2c4a00d473b6/product_three_1776591586884.png" alt="Midnight Vanilla Perfume" class="product-image">
+                        <div class="product-action-overlay">
+                            <button class="btn btn-primary btn-full">Add To Cart | $160</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Midnight Vanilla</h3>
+                        <p class="product-notes">Madagascar Vanilla • Musk • Tonka</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section id="story" class="section story">
+        <div class="container story-container">
+            <div class="story-content reveal">
+                <h2 class="section-title">The Art of Perfumery</h2>
+                <p class="story-text">
+                    At AURA, we believe that a fragrance is more than just a scent; it is an intimate expression of one’s identity. 
+                    Crafted in Grasse, France, each bottle contains a meticulously blended symphony of the world’s rarest and finest ingredients.
+                </p>
+                <p class="story-text">
+                    Our master perfumers dedicate years to finding the perfect balance, ensuring that every drop tells compelling stories of elegance, mystery, and allure.
+                </p>
+                <a href="#" class="btn btn-link">Read Our Story <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
+            </div>
+            <div class="story-image-wrap reveal delay-1">
+                <div class="story-bg-accent"></div>
+                <img src="file:///C:/Users/vhmvi/.gemini/antigravity/brain/a4538887-8fce-45bc-96ed-2c4a00d473b6/hero_perfume_1776591157213.png" alt="Perfume crafting" class="story-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h2 class="brand-logo">AURA</h2>
+                <p class="footer-desc">The essence of absolute luxury. Subscribe for exclusive releases and private viewing events.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Shop</h4>
+                    <a href="#">Best Sellers</a>
+                    <a href="#">New Arrivals</a>
+                    <a href="#">Gift Sets</a>
+                </div>
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Sustainability</a>
+                    <a href="#">Careers</a>
+                </div>
+                <div class="link-group">
+                    <h4>Support</h4>
+                    <a href="#">Contact Us</a>
+                    <a href="#">Shipping & Returns</a>
+                    <a href="#">FAQ</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 AURA Luxury Fragrances. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 16a4 4 0 100-8 4 4 0 000 8z" /><path d="M3 16V8a5 5 0 015-5h8a5 5 0 015 5v8a5 5 0 01-5 5H8a5 5 0 01-5-5z" /><path d="M17.5 6.51l.01-.011" /></svg>
+                </a>
+                <a href="#" aria-label="Twitter">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
